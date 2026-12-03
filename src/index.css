@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Montserrat", sans-serif;
+}
+
+@layer base {
+  html, body, button, input, select, textarea {
+    font-family: "Montserrat", sans-serif;
+  }
+}
